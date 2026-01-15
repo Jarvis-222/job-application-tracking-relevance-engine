@@ -1,2 +1,3 @@
 # job-application-tracking-relevance-engine
-As job searching nowadays has became very difficult and tedious thing, I have decided to build the engine which search the jobs on the google for you and sort them based on your relevance, also keep tracks of the jobs you applied from the confirmation emails received. 
+Job Application Tracking & Relevance Engine is a backend system that ingests job postings from external sources, normalizes and stores them, ranks them based on relevance to a user profile, and tracks application status via email confirmations.
+
